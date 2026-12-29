@@ -2,3 +2,7 @@ node_modules/
 *.tgz
 .tmp/
 .local/
+/.cadence/
+/.claude/
+.npmrc
+.env*
