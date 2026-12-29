@@ -1,0 +1,28 @@
+{
+  "name": "@cadence-garden/patterns",
+  "version": "0.6.0",
+  "private": false,
+  "description": "Public protocol concepts, patterns and card templates",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cadence-garden/core.git",
+    "directory": "packages/patterns"
+  },
+  "files": [
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE",
+    "manifest.json",
+    "concepts/",
+    "patterns/",
+    "templates/",
+    "docs/",
+    "scripts/validate.mjs"
+  ],
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "prepack": "node scripts/validate.mjs"
+  }
+}
